@@ -1,0 +1,171 @@
+/* Reset */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: var(--Grey100);
+}
+
+/* Variables */
+:root {
+  --Purple50: hsl(260, 100%, 95%);
+  --Purple300: hsl(264, 82%, 80%);
+  --Purple500: hsl(263, 55%, 52%);
+  --White: hsl(0, 0%, 100%);
+  --Grey100: hsl(214, 17%, 92%);
+  --Grey200: hsl(0, 0%, 81%);
+  --Grey400: hsl(224, 10%, 45%);
+  --Grey500: hsl(217, 19%, 35%);
+  --Darkblue: hsl(219, 29%, 14%);
+  --Black: hsl(0, 0%, 7%);
+}
+
+/* General */
+img {
+  width: 30px;
+  border-radius: 50%;
+}
+
+p.topContent {
+  font-weight: 600;
+  color: var(--White);
+}
+
+p.bottomContent {
+  font-weight: 500;
+  color: var(--Grey100);
+  font-size: 13px;
+}
+
+h4 {
+  color: var(--Grey200);
+  font-size: 12px;
+}
+
+h4 span {
+  font-size: 10px;
+  color: var(--Grey100);
+}
+
+/* Container */
+.container {
+  height: 100vh;
+  width: 80%;
+  margin: 0 auto;
+  padding: 50px;
+  display: grid;
+  gap: 20px;
+  grid-template-areas:
+    "box1 box1 box2 box3"
+    "box4 box5 box5 box3";
+}
+
+/* Card base */
+.card {
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 30px;
+}
+
+/* Title */
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Card 1 */
+.card1 {
+  background-color: var(--Purple500);
+  grid-area: box1;
+}
+
+/* Card 2 */
+.card2 {
+  background-color: var(--Grey400);
+  grid-area: box2;
+}
+
+/* Card 3 */
+.card3 {
+  background-color: var(--White);
+  grid-area: box3;
+}
+
+.card3Content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card3 h4 {
+  color: var(--Grey400);
+}
+
+.card3 h4 span {
+  color: var(--Grey200);
+}
+
+.card3 .topContent {
+  color: var(--Grey500);
+}
+
+.card3 .bottomContent {
+  color: var(--Grey400);
+  flex-grow: 1;
+}
+
+/* Card 4 */
+.card4 {
+  background-color: var(--White);
+  grid-area: box4;
+}
+
+.card4 h4 {
+  color: var(--Grey400);
+}
+
+.card4 h4 span {
+  color: var(--Grey200);
+}
+
+.card4 .topContent {
+  color: var(--Grey500);
+}
+
+.card4 .bottomContent {
+  color: var(--Grey400);
+}
+
+/* Card 5 */
+.card5 {
+  background-color: var(--Darkblue);
+  grid-area: box5;
+  .topContent {
+    color: var(--Grey200);
+  }
+}
+
+/* Responsive Mobile */
+@media (max-width: 1300px) {
+  .container {
+    width: 100%;
+    grid-template-areas:
+      "box1"
+      "box1"
+      "box2"
+      "box2"
+      "box3"
+      "box3"
+      "box4"
+      "box4"
+      "box5"
+      "box5";
+  }
+}
